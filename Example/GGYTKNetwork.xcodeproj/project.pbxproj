@@ -40,7 +40,7 @@
 		0CF405A3DDFC51466957D1E8 /* Pods-GGYTKNetwork_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGYTKNetwork_Example.release.xcconfig"; path = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example.release.xcconfig"; sourceTree = "<group>"; };
 		1BE7B48F17182DA02FF6220C /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		354C9923EDF21F0A97479DEF /* Pods-GGYTKNetwork_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGYTKNetwork_Tests.release.xcconfig"; path = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		404B25EE1BB434FB29D6A928 /* GGYTKNetwork.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = GGYTKNetwork.podspec; path = ../GGYTKNetwork.podspec; sourceTree = "<group>"; };
+		404B25EE1BB434FB29D6A928 /* GGYTKNetwork.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = GGYTKNetwork.podspec; path = ../GGYTKNetwork.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		42BE35D377A5F8642C36EA47 /* Pods_GGYTKNetwork_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GGYTKNetwork_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		6003F58A195388D20070C39A /* GGYTKNetwork_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GGYTKNetwork_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6003F58D195388D20070C39A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
@@ -503,6 +503,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGYTKNetwork/GGYTKNetwork-Prefix.pch";
 				INFOPLIST_FILE = "GGYTKNetwork/GGYTKNetwork-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -520,6 +521,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGYTKNetwork/GGYTKNetwork-Prefix.pch";
 				INFOPLIST_FILE = "GGYTKNetwork/GGYTKNetwork-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";

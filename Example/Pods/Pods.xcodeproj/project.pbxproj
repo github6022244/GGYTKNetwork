@@ -11,10 +11,9 @@
 		0FEE77A4AFF04776E0D9B867EE62326A /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = DB7ABF5A3140EF275A8D6672D3D0E853 /* AFURLRequestSerialization.m */; };
 		12F4D21930A1B55470C515DF442220AD /* AFNetworkActivityIndicatorManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 727D6E364C138198DDAFA8E2B9E79722 /* AFNetworkActivityIndicatorManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		13356364F69F8E78C92E925A37285F48 /* AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 8FB60ACBA50AF609A70F899F8AA4D32C /* AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		144D2138B24852C9307C91B9F84E4D56 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF9223431D082B337E1ABB47319F51C9 /* CoreGraphics.framework */; };
 		1606CC7C5FB4A069B4C3DDFBD740ADC8 /* GGAFNetworking-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C97FBD9EFA4CB6AFFFDE601A6870F172 /* GGAFNetworking-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		1903BD643230B9503D518DE472194583 /* YTKBatchRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 61E11DC3F341DEF6A55FA6076E86FBAD /* YTKBatchRequest.m */; };
-		196CCC2C2469FB5490723D031DDE5B2B /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C79F05C2552EC8056814BFC43A6AA7CC /* UIKit.framework */; };
+		211A8EC345738A461FBF1E4799090F6B /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AC17D5D758909C54E3C4F7B53892C22 /* SystemConfiguration.framework */; };
 		250934271C0F34A9BB25229A422C479C /* YTKChainRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 65737AE3892533BE8EF8C1F82B0642B0 /* YTKChainRequest.m */; };
 		2990548BA8FBA9CFDD1295939830B901 /* WKWebView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DD1466AC741F9065264F4FA8FBCAF3A /* WKWebView+AFNetworking.m */; };
 		29E4B64D479B1A965B788DF4C853061A /* UIRefreshControl+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 835BA86629800A22A8B2ED61858543F1 /* UIRefreshControl+AFNetworking.m */; };
@@ -25,7 +24,6 @@
 		3A98A14A50FAC7422760CF2DB4A297AB /* YTKBatchRequest.h in Headers */ = {isa = PBXBuildFile; fileRef = 1FD2B36C58A681F5B689D50867CD7500 /* YTKBatchRequest.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		3D3EFCFAE515D4DF67489EEDBD941F3A /* YTKBaseRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = B198B4DED45C03746CF5E493BC1681CB /* YTKBaseRequest.m */; };
 		3D5A021A45A1D1C3BACB6984FCEEF37D /* YTKNetworkAgent.m in Sources */ = {isa = PBXBuildFile; fileRef = 1C865F4094D074C8AD361F52A799973C /* YTKNetworkAgent.m */; };
-		3EF0815B7EF7208E5519BA69CB59A75A /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E2A7D615ED6D30A82AA7C0099BE02A2 /* MobileCoreServices.framework */; };
 		406D28DE3C22CC075616EB312D011E93 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E751D8CB4AACCCF4FCC3131C279DCED /* AFURLSessionManager.m */; };
 		430944D3672A969062E9AD8935547D81 /* YTKNetworkAgent.h in Headers */ = {isa = PBXBuildFile; fileRef = AC05CA31CA418134653E7FD31107E1E2 /* YTKNetworkAgent.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		46034ADEC9118ECDE38DEDE0955D78B5 /* Pods-GGYTKNetwork_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8053074815FFE6487966B682923E6D68 /* Pods-GGYTKNetwork_Example-dummy.m */; };
@@ -34,25 +32,27 @@
 		4DC82503E5987362096FF11D8878023E /* YTKBatchRequestAgent.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DE3EC9DF24CC222A5DFC0FD831F1630 /* YTKBatchRequestAgent.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		4DCD8D16B7C4311908BFFFA4E23C623C /* AFAutoPurgingImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 6F43C831907B96F4D819F852B7632232 /* AFAutoPurgingImageCache.m */; };
 		5E09E30BDDA3624E73CA30D02E288A75 /* AFSecurityPolicy.h in Headers */ = {isa = PBXBuildFile; fileRef = DAF76A9299FEDE66D1BD1C3B70EE3250 /* AFSecurityPolicy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6187647D9898BC731974B89BED3CA6E0 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 87B607876D3A4CE7A427DBE49A89716F /* CoreGraphics.framework */; };
 		61F4673FAB502AAFD7A6A14A3B0D32AA /* AFURLSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 0C3D7AB492DAB804740C2358CAA5362A /* AFURLSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		703CBDFC485C3DAD1CAF326CA197D846 /* GGYTKNetwork-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D14EF54709A74AB0FE4006B1A94EB50E /* GGYTKNetwork-dummy.m */; };
+		79176FAF012598FECB73B75AA602887D /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 01BFF5D90FF73EA6E29CDF73B0E4ED67 /* MobileCoreServices.framework */; };
 		7AAB41D2406B50C605556D1692F79BB2 /* UIButton+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = B131B167AC93E74D4B8341FC30D82B86 /* UIButton+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7B20A440D7FC9EEF419C680A01503E92 /* YTKNetworkPrivate.h in Headers */ = {isa = PBXBuildFile; fileRef = 15D088F48FECE37630E5D3D2D4FE7FD5 /* YTKNetworkPrivate.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7C0D919670DC7E1E3201C4D317091950 /* YTKChainRequest.h in Headers */ = {isa = PBXBuildFile; fileRef = CF63E0FE56C4260DE1D8289E83FB4972 /* YTKChainRequest.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		8184BD7A9F3430EF42885211BDE7FFB7 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D90DB8E0BAFC648E4D11CEC7DD19D50 /* SystemConfiguration.framework */; };
 		8193555F4602035221AEBF0F1BEDAEFD /* YTKRequestEventAccessory.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E8528508CB2C32B6A61750FA3A151CD /* YTKRequestEventAccessory.m */; };
 		81A6005321BAE1ED9CAE318CFA45AFF2 /* YTKChainRequestAgent.h in Headers */ = {isa = PBXBuildFile; fileRef = A9C6B904763560EFD24267C8E34A32C9 /* YTKChainRequestAgent.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		81FABDC923A93573840DC135E8910DFF /* UIImageView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = A9A1F5B9096006CC43209E14E8CBF2BC /* UIImageView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		84CFB8DFE5E708E6049767981DDAD12B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */; };
-		86F21E8C405551DD4C68C80ABAABD29A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */; };
 		871EC5FAA8C715279BF65EAFF6BF4540 /* UIImageView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = DCE812B4322BBF53E2BE199688C70094 /* UIImageView+AFNetworking.m */; };
 		9214858A4BB5B21E25182007823DCE9C /* UIActivityIndicatorView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 86C268274A1265ADE6E3EF1B50C0EA44 /* UIActivityIndicatorView+AFNetworking.m */; };
+		9384FF6427905875F2A8403FB9C32069 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */; };
 		938DAF668C04F292009AADE80DF93D0F /* AFAutoPurgingImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 062D50690716A6A298C094558A831CBD /* AFAutoPurgingImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		94442045B27AB2200FA755D3058E1217 /* Pods-GGYTKNetwork_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F2782C2B7F8069DE23C9F62611099D5A /* Pods-GGYTKNetwork_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9768D16429477A00EBFBDDD0A8A4726D /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AD6B0DA217FDCAA8A4610E10CB806663 /* UIKit.framework */; };
 		980018DDA12D1F284628B26F4EC54A25 /* UIActivityIndicatorView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 2D0E0D204BF441DC949F1D429BD39137 /* UIActivityIndicatorView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A14757729E45C226D4590BD730902552 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 82AEE6BFCE20FB3BDDBC46EEC7502ACB /* PrivacyInfo.xcprivacy */; };
 		A2C39056319255D9ACFCC5145B765E33 /* YTKRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 6233D9CB4EED9E28EC885E6436699AE5 /* YTKRequest.m */; };
 		A3D4E725CDB312CCF9A56CD8635A880D /* YTKRequest.h in Headers */ = {isa = PBXBuildFile; fileRef = 19DF662AD57BA5ED6D45B2C58A5F2016 /* YTKRequest.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A5BFD4838E9D1F6C7F0606E59DDEA6BB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */; };
 		A6DC0CC8D8DFB6C118F8E680D16A980E /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 804055F8A3CAE3E13E3C7ABBCBD47073 /* AFHTTPSessionManager.m */; };
 		AA21AE15A87C5428C01FBE56EF9ABE80 /* YTKBatchRequestAgent.m in Sources */ = {isa = PBXBuildFile; fileRef = 9064338DBE26E2467B8DFEDA978296C2 /* YTKBatchRequestAgent.m */; };
 		AADEF31136342ADD7E04D83F52F8CE0F /* GGYTKNetwork-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A1492C2F3285F5D05F7A0006E0940378 /* GGYTKNetwork-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -61,16 +61,16 @@
 		B010332D8A013F5389B9FE4B16CFE2D8 /* GGAFNetworking-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = ABA5779EA1D0EA8F0E7B91C68A70E9E7 /* GGAFNetworking-dummy.m */; };
 		B7CB0D11FFB91D27A2C9C9388D475C4A /* AFURLResponseSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 11B34B3575D892CA4CBFC6DB32F6F5DF /* AFURLResponseSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		B9F115F589C22766E2CF14365A6A5DAA /* YTKNetworkPrivate.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E1DB5990B82B16C5C9AFFE0FF9DBFBD /* YTKNetworkPrivate.m */; };
+		BB66CF889173FF270258AAF57BB83994 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */; };
 		BB8EA0C54FE83B242F0C92325653C7BC /* AFCompatibilityMacros.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C96C93D1B2F92C117FD80544F31B817 /* AFCompatibilityMacros.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		BDBD542BE0E966AFB082951F778A5CC5 /* AFHTTPSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E76C07A51834801754752DFE1FCD743 /* AFHTTPSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		BF3D9EB094350397ED26D5FEEF7EA22A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */; };
 		C12074D089FBA799E8EB8B6D42AB553A /* UIKit+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 31D10B3663DF1DEA4CAC4C1270A64FA8 /* UIKit+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		C14B28B15E5F43B2F273D41FFB9901E9 /* WKWebView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A1506BF8E7EB922B688C945C89B97D7 /* WKWebView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		C176FDF95677021ACAAAB19FB9CB76BE /* YTKNetwork.h in Headers */ = {isa = PBXBuildFile; fileRef = E4F7580F5AE9E7A3D5A6789B2662B200 /* YTKNetwork.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D41CB1414449B7E9691AEE8010039479 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = 54F0D62CA4A45AD08E872D4DA8824BBA /* AFSecurityPolicy.m */; };
 		D6AB2236DFF9BF984CAB4A77D46DA655 /* YTKNetworkConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = F2861FCBF00D534091F89C434A352128 /* YTKNetworkConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D8CB482020DABD6AF58B6945C2784503 /* Pods-GGYTKNetwork_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F37D5F954F085F3E475FB338CD676EDA /* Pods-GGYTKNetwork_Tests-dummy.m */; };
-		DC8E3D72EA7515ECD8F0A802C5842B0C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */; };
+		D9A5928774FA9B80C7C4BF5FC23281EC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */; };
 		DDD2CF136F8DA508425BE924FCD167D0 /* YTKBaseRequest.h in Headers */ = {isa = PBXBuildFile; fileRef = 3A28D0B11F7BC80FCC88523294F2733A /* YTKBaseRequest.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E2D389BCEFA75F650FF3CE5DA55771FA /* UIRefreshControl+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 6DE4F04AD135213B885080E6624C2F47 /* UIRefreshControl+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		E42FE074C4D4934424B5C9FBD1A1B415 /* AFNetworkActivityIndicatorManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 9016153B03A1B030F166C28E6B98D6EE /* AFNetworkActivityIndicatorManager.m */; };
@@ -113,6 +113,7 @@
 
 /* Begin PBXFileReference section */
 		00BC63823CDEE67C89A3D1E704308B66 /* Pods-GGYTKNetwork_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGYTKNetwork_Example.release.xcconfig"; sourceTree = "<group>"; };
+		01BFF5D90FF73EA6E29CDF73B0E4ED67 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/MobileCoreServices.framework; sourceTree = DEVELOPER_DIR; };
 		01F95EEAD0D9339EA320BA4429476094 /* Pods-GGYTKNetwork_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGYTKNetwork_Example-Info.plist"; sourceTree = "<group>"; };
 		062D50690716A6A298C094558A831CBD /* AFAutoPurgingImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFAutoPurgingImageCache.h; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/AFAutoPurgingImageCache.h"; sourceTree = "<group>"; };
 		0C11ABA48D4B844C926FED7CD4F8AD63 /* YTKNetworkConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKNetworkConfig.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKNetworkConfig.m; sourceTree = "<group>"; };
@@ -127,7 +128,6 @@
 		1FD2B36C58A681F5B689D50867CD7500 /* YTKBatchRequest.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YTKBatchRequest.h; path = GGYTKNetwork/Classes/YTKNetwork/YTKBatchRequest.h; sourceTree = "<group>"; };
 		287272224D917C403A8CC67A269AA8EC /* GGAFNetworking.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGAFNetworking.debug.xcconfig; sourceTree = "<group>"; };
 		2D0E0D204BF441DC949F1D429BD39137 /* UIActivityIndicatorView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIActivityIndicatorView+AFNetworking.h"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.h"; sourceTree = "<group>"; };
-		2D90DB8E0BAFC648E4D11CEC7DD19D50 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/SystemConfiguration.framework; sourceTree = DEVELOPER_DIR; };
 		2DD1466AC741F9065264F4FA8FBCAF3A /* WKWebView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "WKWebView+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/WKWebView+AFNetworking.m"; sourceTree = "<group>"; };
 		2E1DB5990B82B16C5C9AFFE0FF9DBFBD /* YTKNetworkPrivate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKNetworkPrivate.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKNetworkPrivate.m; sourceTree = "<group>"; };
 		2E751D8CB4AACCCF4FCC3131C279DCED /* AFURLSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLSessionManager.m; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFURLSessionManager.m; sourceTree = "<group>"; };
@@ -139,7 +139,6 @@
 		3E8528508CB2C32B6A61750FA3A151CD /* YTKRequestEventAccessory.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKRequestEventAccessory.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKRequestEventAccessory.m; sourceTree = "<group>"; };
 		4074E2E7B4334D6D06065BD97BC40679 /* Pods-GGYTKNetwork_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGYTKNetwork_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		415CDFEC4F7DC4E2AE467615520F3EF4 /* GGYTKNetwork.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGYTKNetwork.modulemap; sourceTree = "<group>"; };
-		43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		44877BFD1A0EDD9DF30D0299D7217846 /* YTKChainRequestAgent.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKChainRequestAgent.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKChainRequestAgent.m; sourceTree = "<group>"; };
 		4EB7A2936510DE076AFB6629672FAE1A /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkReachabilityManager.m; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
 		4FA0230A05D4E349FB6AA5CD70CD2B76 /* AFImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFImageDownloader.m; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/AFImageDownloader.m"; sourceTree = "<group>"; };
@@ -149,7 +148,6 @@
 		5AB1B623C0D892F9BFE68A7A8DDF6E73 /* GGAFNetworking-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGAFNetworking-prefix.pch"; sourceTree = "<group>"; };
 		5CDBC41DAE7FF3AAD9D3C0779327CAFF /* GGYTKNetwork.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGYTKNetwork.release.xcconfig; sourceTree = "<group>"; };
 		5E1CEEC74CCE679A09289319AFED3FC3 /* Pods-GGYTKNetwork_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGYTKNetwork_Tests-Info.plist"; sourceTree = "<group>"; };
-		5E2A7D615ED6D30A82AA7C0099BE02A2 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/MobileCoreServices.framework; sourceTree = DEVELOPER_DIR; };
 		61E11DC3F341DEF6A55FA6076E86FBAD /* YTKBatchRequest.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKBatchRequest.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKBatchRequest.m; sourceTree = "<group>"; };
 		62265BB748F31D7894D155857460AF15 /* UIButton+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIButton+AFNetworking.m"; sourceTree = "<group>"; };
 		6233D9CB4EED9E28EC885E6436699AE5 /* YTKRequest.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKRequest.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKRequest.m; sourceTree = "<group>"; };
@@ -162,12 +160,14 @@
 		720F0435D4A737752E8EF9E888720E3B /* Pods-GGYTKNetwork_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGYTKNetwork_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		727D6E364C138198DDAFA8E2B9E79722 /* AFNetworkActivityIndicatorManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityIndicatorManager.h; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/AFNetworkActivityIndicatorManager.h"; sourceTree = "<group>"; };
 		74B43A6C33729EE7B547D4EC86499F9C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		7AC17D5D758909C54E3C4F7B53892C22 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/SystemConfiguration.framework; sourceTree = DEVELOPER_DIR; };
 		7E76C07A51834801754752DFE1FCD743 /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFHTTPSessionManager.h; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFHTTPSessionManager.h; sourceTree = "<group>"; };
 		804055F8A3CAE3E13E3C7ABBCBD47073 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFHTTPSessionManager.m; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFHTTPSessionManager.m; sourceTree = "<group>"; };
 		8053074815FFE6487966B682923E6D68 /* Pods-GGYTKNetwork_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGYTKNetwork_Example-dummy.m"; sourceTree = "<group>"; };
 		82AEE6BFCE20FB3BDDBC46EEC7502ACB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = GGAFNetworking/Assets/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		835BA86629800A22A8B2ED61858543F1 /* UIRefreshControl+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIRefreshControl+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIRefreshControl+AFNetworking.m"; sourceTree = "<group>"; };
 		86C268274A1265ADE6E3EF1B50C0EA44 /* UIActivityIndicatorView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIActivityIndicatorView+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.m"; sourceTree = "<group>"; };
+		87B607876D3A4CE7A427DBE49A89716F /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
 		89308B095B2A0AFB7188D952D602CEFD /* Pods-GGYTKNetwork_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGYTKNetwork_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		8FB60ACBA50AF609A70F899F8AA4D32C /* AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworking.h; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFNetworking.h; sourceTree = "<group>"; };
 		9016153B03A1B030F166C28E6B98D6EE /* AFNetworkActivityIndicatorManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityIndicatorManager.m; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/AFNetworkActivityIndicatorManager.m"; sourceTree = "<group>"; };
@@ -185,6 +185,7 @@
 		A9C6B904763560EFD24267C8E34A32C9 /* YTKChainRequestAgent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YTKChainRequestAgent.h; path = GGYTKNetwork/Classes/YTKNetwork/YTKChainRequestAgent.h; sourceTree = "<group>"; };
 		ABA5779EA1D0EA8F0E7B91C68A70E9E7 /* GGAFNetworking-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGAFNetworking-dummy.m"; sourceTree = "<group>"; };
 		AC05CA31CA418134653E7FD31107E1E2 /* YTKNetworkAgent.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YTKNetworkAgent.h; path = GGYTKNetwork/Classes/YTKNetwork/YTKNetworkAgent.h; sourceTree = "<group>"; };
+		AD6B0DA217FDCAA8A4610E10CB806663 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		AFD34E78A3788D7C6C2AA3117BDCDCAD /* AFImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFImageDownloader.h; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/AFImageDownloader.h"; sourceTree = "<group>"; };
 		B131B167AC93E74D4B8341FC30D82B86 /* UIButton+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+AFNetworking.h"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIButton+AFNetworking.h"; sourceTree = "<group>"; };
 		B198B4DED45C03746CF5E493BC1681CB /* YTKBaseRequest.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YTKBaseRequest.m; path = GGYTKNetwork/Classes/YTKNetwork/YTKBaseRequest.m; sourceTree = "<group>"; };
@@ -192,8 +193,8 @@
 		C37C8E983ACE8E928F1AA3092771E47C /* GGAFNetworking-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGAFNetworking-Info.plist"; sourceTree = "<group>"; };
 		C576FEF365E6E6E5408B399663984428 /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkReachabilityManager.h; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
 		C71D56025D643634DA6C7D3809A5FC06 /* GGYTKNetwork-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGYTKNetwork-Info.plist"; sourceTree = "<group>"; };
-		C79F05C2552EC8056814BFC43A6AA7CC /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
 		C97FBD9EFA4CB6AFFFDE601A6870F172 /* GGAFNetworking-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGAFNetworking-umbrella.h"; sourceTree = "<group>"; };
+		CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		CF63E0FE56C4260DE1D8289E83FB4972 /* YTKChainRequest.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YTKChainRequest.h; path = GGYTKNetwork/Classes/YTKNetwork/YTKChainRequest.h; sourceTree = "<group>"; };
 		D14EF54709A74AB0FE4006B1A94EB50E /* GGYTKNetwork-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGYTKNetwork-dummy.m"; sourceTree = "<group>"; };
 		D72C9D8DF9BF3DD22C586FF321D839B2 /* GGAFNetworking */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GGAFNetworking; path = GGAFNetworking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -201,7 +202,6 @@
 		DAF76A9299FEDE66D1BD1C3B70EE3250 /* AFSecurityPolicy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFSecurityPolicy.h; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFSecurityPolicy.h; sourceTree = "<group>"; };
 		DB7ABF5A3140EF275A8D6672D3D0E853 /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLRequestSerialization.m; path = GGAFNetworking/Classes/AFNetworking/AFNetworking/AFURLRequestSerialization.m; sourceTree = "<group>"; };
 		DCE812B4322BBF53E2BE199688C70094 /* UIImageView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIImageView+AFNetworking.m"; sourceTree = "<group>"; };
-		DF9223431D082B337E1ABB47319F51C9 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
 		E139A19BC1F56B0755854DC95916A1E3 /* Pods-GGYTKNetwork_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGYTKNetwork_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
 		E1B6DC03086CCCAD8803261E156016F2 /* UIProgressView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIProgressView+AFNetworking.m"; path = "GGAFNetworking/Classes/AFNetworking/UIKit+AFNetworking/UIProgressView+AFNetworking.m"; sourceTree = "<group>"; };
 		E4F7580F5AE9E7A3D5A6789B2662B200 /* YTKNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YTKNetwork.h; path = GGYTKNetwork/Classes/YTKNetwork/YTKNetwork.h; sourceTree = "<group>"; };
@@ -218,7 +218,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DC8E3D72EA7515ECD8F0A802C5842B0C /* Foundation.framework in Frameworks */,
+				A5BFD4838E9D1F6C7F0606E59DDEA6BB /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,7 +226,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				84CFB8DFE5E708E6049767981DDAD12B /* Foundation.framework in Frameworks */,
+				D9A5928774FA9B80C7C4BF5FC23281EC /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -234,11 +234,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				144D2138B24852C9307C91B9F84E4D56 /* CoreGraphics.framework in Frameworks */,
-				86F21E8C405551DD4C68C80ABAABD29A /* Foundation.framework in Frameworks */,
-				3EF0815B7EF7208E5519BA69CB59A75A /* MobileCoreServices.framework in Frameworks */,
-				8184BD7A9F3430EF42885211BDE7FFB7 /* SystemConfiguration.framework in Frameworks */,
-				196CCC2C2469FB5490723D031DDE5B2B /* UIKit.framework in Frameworks */,
+				6187647D9898BC731974B89BED3CA6E0 /* CoreGraphics.framework in Frameworks */,
+				9384FF6427905875F2A8403FB9C32069 /* Foundation.framework in Frameworks */,
+				79176FAF012598FECB73B75AA602887D /* MobileCoreServices.framework in Frameworks */,
+				211A8EC345738A461FBF1E4799090F6B /* SystemConfiguration.framework in Frameworks */,
+				9768D16429477A00EBFBDDD0A8A4726D /* UIKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -246,7 +246,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BF3D9EB094350397ED26D5FEEF7EA22A /* Foundation.framework in Frameworks */,
+				BB66CF889173FF270258AAF57BB83994 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -329,6 +329,18 @@
 			path = "Target Support Files/Pods-GGYTKNetwork_Tests";
 			sourceTree = "<group>";
 		};
+		22C85B4C9DB8591E474E1B6D8AD3F341 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				87B607876D3A4CE7A427DBE49A89716F /* CoreGraphics.framework */,
+				CF3E15C2838812AE229FC034CA2A1E33 /* Foundation.framework */,
+				01BFF5D90FF73EA6E29CDF73B0E4ED67 /* MobileCoreServices.framework */,
+				7AC17D5D758909C54E3C4F7B53892C22 /* SystemConfiguration.framework */,
+				AD6B0DA217FDCAA8A4610E10CB806663 /* UIKit.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		2F719BDD7EE424C148981D5B9A2F5D4E /* Resources */ = {
 			isa = PBXGroup;
 			children = (
@@ -343,18 +355,6 @@
 				09259BBE69C53588F9328292E0C896E4 /* GGAFNetworking */,
 			);
 			name = Pods;
-			sourceTree = "<group>";
-		};
-		6DE18070CC17349F57BBB6C9998D6630 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				DF9223431D082B337E1ABB47319F51C9 /* CoreGraphics.framework */,
-				43FFE852186C6E92E32D070FEF752E50 /* Foundation.framework */,
-				5E2A7D615ED6D30A82AA7C0099BE02A2 /* MobileCoreServices.framework */,
-				2D90DB8E0BAFC648E4D11CEC7DD19D50 /* SystemConfiguration.framework */,
-				C79F05C2552EC8056814BFC43A6AA7CC /* UIKit.framework */,
-			);
-			name = iOS;
 			sourceTree = "<group>";
 		};
 		7873CA592BE9B047736E6C37D68D4C9B /* Targets Support Files */ = {
@@ -451,7 +451,7 @@
 		B94D7768568A9992200DB461E8CF687F /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				6DE18070CC17349F57BBB6C9998D6630 /* iOS */,
+				22C85B4C9DB8591E474E1B6D8AD3F341 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -638,7 +638,7 @@
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 100;
 			productRefGroup = 85407079FD1B2BFB6CF2ED12ED7AFC45 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -771,9 +771,46 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		1E644BF76BB073A6989599FF7BB3FF82 /* Debug */ = {
+		1A6EF95FC6FA78C47E58D03902B1343B /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B4FD1F65D5471DC1A1D74273B7380FC2 /* Pods-GGYTKNetwork_Tests.debug.xcconfig */;
+			baseConfigurationReference = 6317C62E1651D968980464AED1292FB3 /* GGAFNetworking.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GGAFNetworking/GGAFNetworking-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = GGAFNetworking;
+				PRODUCT_NAME = GGAFNetworking;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		56D5C09245C38021FB9AC7BC234D3203 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00BC63823CDEE67C89A3D1E704308B66 /* Pods-GGYTKNetwork_Example.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -788,12 +825,12 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests-Info.plist";
+				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests.modulemap";
+				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example.modulemap";
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PODS_ROOT = "$(SRCROOT)";
@@ -802,12 +839,49 @@
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		59E60FAB14FAAA963D7984DA6EDBFDE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57DCECED21E47EB9CEBA3A7C6A7CA734 /* GGYTKNetwork.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GGYTKNetwork/GGYTKNetwork-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork.modulemap";
+				PRODUCT_MODULE_NAME = GGYTKNetwork;
+				PRODUCT_NAME = GGYTKNetwork;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
 		};
-		34387902A4FF7D9C0EAABD7D0C2DAA60 /* Release */ = {
+		87BBA273CCA211B6EC745C0640428476 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 5CDBC41DAE7FF3AAD9D3C0779327CAFF /* GGYTKNetwork.release.xcconfig */;
 			buildSettings = {
@@ -827,7 +901,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MODULEMAP_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork.modulemap";
 				PRODUCT_MODULE_NAME = GGYTKNetwork;
@@ -844,7 +918,43 @@
 			};
 			name = Release;
 		};
-		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+		89829B406E1BD52973187B422425C437 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B4FD1F65D5471DC1A1D74273B7380FC2 /* Pods-GGYTKNetwork_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -897,7 +1007,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -910,11 +1020,10 @@
 			};
 			name = Debug;
 		};
-		92707514B80A6D2B2416104343DBD2DB /* Release */ = {
+		943ACE109EE36571580E94B4898CFF4A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 00BC63823CDEE67C89A3D1E704308B66 /* Pods-GGYTKNetwork_Example.release.xcconfig */;
+			baseConfigurationReference = 287272224D917C403A8CC67A269AA8EC /* GGAFNetworking.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
@@ -927,27 +1036,27 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example-Info.plist";
+				GCC_PREFIX_HEADER = "Target Support Files/GGAFNetworking/GGAFNetworking-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				MODULEMAP_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = GGAFNetworking;
+				PRODUCT_NAME = GGAFNetworking;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
-		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -997,7 +1106,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1009,115 +1118,7 @@
 			};
 			name = Release;
 		};
-		CCC0B14D3BF43F9F5C534E65013A8C32 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 287272224D917C403A8CC67A269AA8EC /* GGAFNetworking.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GGAFNetworking/GGAFNetworking-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking.modulemap";
-				PRODUCT_MODULE_NAME = GGAFNetworking;
-				PRODUCT_NAME = GGAFNetworking;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		DDD0B4E4A491BCD14D618064FF16FA33 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 57DCECED21E47EB9CEBA3A7C6A7CA734 /* GGYTKNetwork.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GGYTKNetwork/GGYTKNetwork-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGYTKNetwork/GGYTKNetwork.modulemap";
-				PRODUCT_MODULE_NAME = GGYTKNetwork;
-				PRODUCT_NAME = GGYTKNetwork;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		E357DA498073CC497DAC9D94E11813C0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 89308B095B2A0AFB7188D952D602CEFD /* Pods-GGYTKNetwork_Example.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		EAE54FE490BD94DE219D0AAAC9511276 /* Release */ = {
+		C257E95E000C43A0BDEBD00B137623E2 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 720A6BFD779D325B9F89896F8ED988F6 /* Pods-GGYTKNetwork_Tests.release.xcconfig */;
 			buildSettings = {
@@ -1136,7 +1137,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Tests/Pods-GGYTKNetwork_Tests.modulemap";
@@ -1154,10 +1155,11 @@
 			};
 			name = Release;
 		};
-		F67839A7A5C661E310A1795C324C4A71 /* Release */ = {
+		D2410C87341C08AAA6E460C8972630B4 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6317C62E1651D968980464AED1292FB3 /* GGAFNetworking.release.xcconfig */;
+			baseConfigurationReference = 89308B095B2A0AFB7188D952D602CEFD /* Pods-GGYTKNetwork_Example.debug.xcconfig */;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
@@ -1170,26 +1172,24 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GGAFNetworking/GGAFNetworking-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking-Info.plist";
+				INFOPLIST_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGAFNetworking/GGAFNetworking.modulemap";
-				PRODUCT_MODULE_NAME = GGAFNetworking;
-				PRODUCT_NAME = GGAFNetworking;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGYTKNetwork_Example/Pods-GGYTKNetwork_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -1197,8 +1197,8 @@
 		0D9DEA9926B39C2F4CDBF503D4B4EB37 /* Build configuration list for PBXNativeTarget "Pods-GGYTKNetwork_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1E644BF76BB073A6989599FF7BB3FF82 /* Debug */,
-				EAE54FE490BD94DE219D0AAAC9511276 /* Release */,
+				89829B406E1BD52973187B422425C437 /* Debug */,
+				C257E95E000C43A0BDEBD00B137623E2 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1206,8 +1206,8 @@
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
-				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1215,8 +1215,8 @@
 		5CA8F44A30170C7D72BB499EDAF3B81C /* Build configuration list for PBXNativeTarget "GGYTKNetwork" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DDD0B4E4A491BCD14D618064FF16FA33 /* Debug */,
-				34387902A4FF7D9C0EAABD7D0C2DAA60 /* Release */,
+				59E60FAB14FAAA963D7984DA6EDBFDE5 /* Debug */,
+				87BBA273CCA211B6EC745C0640428476 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1224,8 +1224,8 @@
 		6AA608A8CEAC9838DEB6007F50067DAF /* Build configuration list for PBXNativeTarget "GGAFNetworking" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				CCC0B14D3BF43F9F5C534E65013A8C32 /* Debug */,
-				F67839A7A5C661E310A1795C324C4A71 /* Release */,
+				943ACE109EE36571580E94B4898CFF4A /* Debug */,
+				1A6EF95FC6FA78C47E58D03902B1343B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1233,8 +1233,8 @@
 		AAA695F0933AB5187B1513219E7B0AA1 /* Build configuration list for PBXNativeTarget "Pods-GGYTKNetwork_Example" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E357DA498073CC497DAC9D94E11813C0 /* Debug */,
-				92707514B80A6D2B2416104343DBD2DB /* Release */,
+				D2410C87341C08AAA6E460C8972630B4 /* Debug */,
+				56D5C09245C38021FB9AC7BC234D3203 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

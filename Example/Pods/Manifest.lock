@@ -1,13 +1,13 @@
 PODS:
-  - GGAFNetworking (0.1.5)
-  - GGYTKNetwork (0.1.0):
+  - GGAFNetworking (1.1.1)
+  - GGYTKNetwork (0.1.1):
     - GGAFNetworking
 
 DEPENDENCIES:
   - GGYTKNetwork (from `../`)
 
 SPEC REPOS:
-  trunk:
+  https://github.com/github6022244/GGPodSpecs.git:
     - GGAFNetworking
 
 EXTERNAL SOURCES:
@@ -15,9 +15,9 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGAFNetworking: 100a169771f4b7745038b0c0a62a1ec827eed9ca
-  GGYTKNetwork: 650bb5215263ce3fbfe4378305a7f67b9e275e2f
+  GGAFNetworking: 5fa21b3d60e7762a582d21b67286d2e5baf74ab3
+  GGYTKNetwork: 3043b0ba831c9bdec2e315371d4a736b968d095c
 
-PODFILE CHECKSUM: 7c512570d314cbff6b3ad00400bb3e1ba4e3b26d
+PODFILE CHECKSUM: 8af105a726a76c18773f73e458a8e81054484357
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0

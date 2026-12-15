@@ -1,6 +1,8 @@
+source 'https://github.com/github6022244/GGPodSpecs.git'
+
 use_frameworks!
 
-platform :ios, '13.0'
+platform :ios, '15.0'
 
 target 'GGYTKNetwork_Example' do
   pod 'GGYTKNetwork', :path => '../'
